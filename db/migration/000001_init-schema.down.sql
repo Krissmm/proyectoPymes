@@ -1,0 +1,12 @@
+DROP TABLE IF EXISTS resena;
+DROP TABLE IF EXISTS notificacion;
+DROP TABLE IF EXISTS imagen;
+DROP TABLE IF EXISTS denuncia;
+DROP TABLE IF EXISTS publicacion;
+DROP TABLE IF EXISTS contactoredessociales;
+DROP TABLE IF EXISTS redessociales;
+DROP TABLE IF EXISTS contacto;
+DROP TABLE IF EXISTS usuariorol;
+DROP TABLE IF EXISTS rol;
+DROP TABLE IF EXISTS categoria;
+DROP TABLE IF EXISTS usuario;
